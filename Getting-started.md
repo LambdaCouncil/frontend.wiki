@@ -2,6 +2,9 @@
 
 ## Installation
 
+| WARNING: Do not use the npm command as this can mess things up later down the road. Please use Yarn |
+| --- |
+
 1. Clone the repo `git clone https://github.com/LambdaCouncil/frontend.git` and cd into it
 2. Run `yarn` to install all dependencies
 2. Run `yarn global add expo-cli`
