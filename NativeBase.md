@@ -14,42 +14,47 @@ Instead of importing components from React Native like:
 import { View } from "react-native"
 ```
 
-Do this:
+1. Do this:
 
-```javascript
-import { View } from "native-base"
-```
+    ```javascript
+    import { View } from "native-base"
+    ```
 
-When you want to use a customized style just simply put the class name as a prop
+2. When you want to use a customized style just simply put the class name as a prop
 
-```JSX
-<View class1>
-    { content }
-</View>
-```
+    ```JSX
+    <View class1>
+        { content }
+    </View>
+    ```
 
-Now to define the `class1` style:
+3. Now to define the `class1` style:
 
-Navigate to the `native-base-theme` folder in the repo. Here you will find `components` and `variables` folders. In `components` are all the components you want to define classes on. `variables` are where you will define global attributes for your component styles to use, such as `logoColor` or `DEVICE_STATUSBAR_HEIGHT`
+    Navigate to the `native-base-theme` folder in the repo. Here you will find:
 
-In `components` you will find a `View.js` file. Opening it will reveal something like: 
-```JSX
-import variable, { platform, PLATFORM } from './../variables/commonColor'
+    1. `components` folder
+        * This is where all components are defined with their custom style classes
+    2. `variables` folder
+        * This is where global values (like #`logoColor` or `DEVICE_HEIGHT`) are provided that the components may import
 
-export default _ => {
+    In `components` you will find a `View.js` file. Opening it will reveal something like: 
+    ```JSX
+    import variable, { platform, PLATFORM } from './../variables/commonColor'
 
-  const { ui, text } = variable.councils
+    export default _ => {
 
-  return {
-    '.class1': {
-        padding: variable.contentPadding
-    },
-    '.otherClass': {
-        display: 'flex'
+      const { ui, text } = variable.councils
+
+      return {
+        '.class1': {
+            padding: variable.contentPadding
+        },
+        '.otherClass': {
+            display: 'flex'
+        }
+      }
+
     }
-  }
+    ```
 
-}
-```
-
-So we can see that when we add `class1` to a View element it will search in `native-base-theme/components/View.js` for the `.class1` attribute and will apply those styles
+    So we can see that when we add `class1` to a View element it will search in `native-base-theme/components/View.js` for the `.class1` attribute and will apply padding of a variable we defined in the `variables` folder
