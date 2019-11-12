@@ -1,4 +1,5 @@
 * [Home](https://github.com/LambdaCouncil/frontend/wiki/)
 * [Tech Stack](https://github.com/LambdaCouncil/frontend/wiki/Tech-Stack)
 * [NativeBase](https://github.com/LambdaCouncil/frontend/wiki/NativeBase)
+  * [Why?](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#why)
   * [Example](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#example)
