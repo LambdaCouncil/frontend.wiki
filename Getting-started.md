@@ -29,3 +29,12 @@ To access the project (make sure the phone has Expo installed):
 * For Android:
   1. During publishing there should have been a link provided like `https://expo.io/@lambdacouncils/councils.`
   2. Use that link to access the project
+
+## IMPORTANT
+
+### `DO NOT EJECT`
+### `DO NOT REACT-NATIVE LINK`
+
+Expo is a very nice tool that allows live reloading, publishing, app executables for iOS and Android app stores, and keeps the platforms/codebase agnostic. `DO NOT EJECT`. As soon as you eject the project it will be very hard to go back and you can no longer use Expo. Additionally you will have to manage Android and iOS configurations and manually build your app for both platforms when it comes time to put it on the app stores
+
+If you ever see a react native module that you want to use that tells you to `react-native link` this is assuming that your project is ejected. Do not use this module, instead search for an `Expo` alternative. If there are no alternatives then you need to rethink the problem or come up with your own workaround
