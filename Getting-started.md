@@ -10,7 +10,7 @@
 2. Run `yarn global add expo-cli`
 3. Run `yarn start`
 4. Download `Expo` on your phone
-5. Scan the QR code
+5. Scan the QR code or launch with your emulator
     * For iOS: Use the Camera app and a notification should appear, click it
     * For Android: Use the Expo app 
 
