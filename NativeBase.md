@@ -4,7 +4,7 @@
 
 We chose to go with NativeBase for styling our application because it centralizes all styles for a component and minimizes JSX bloat for specifying a style
 
-Other solutions require importing extra components or variables and usually limit your flexibility for a component. With NativeBase we can solve both by predefining component class styles and then just passing a variable name as a prop to apply them. Its pretty elegant and keeps JSX clean but also increases the learning curve for the application
+Other solutions require importing extra components or variables and usually limit your flexibility for a component. With NativeBase we can solve both by predefining component class styles and then just passing a variable name as a prop to apply them. Its pretty elegant and keeps JSX clean but in turn increases the learning curve for the application
 
 ## Example
 
