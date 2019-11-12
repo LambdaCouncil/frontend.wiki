@@ -1,0 +1,12 @@
+# Technologies used
+Front End:
+* React Native using [Expo](https://expo.io/)
+    - React Native Hooks
+    - [React Router Native](https://reacttraining.com/react-router/native/guides/quick-start)
+    - [Native Base](https://nativebase.io/)
+    - Redux (w/Thunk)
+
+Back End:
+* Firebase
+    - Auth: Username/Password
+    - Database: Cloud Firestore
