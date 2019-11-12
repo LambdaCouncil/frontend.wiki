@@ -4,7 +4,7 @@ Front End:
     - React Native Hooks
     - [React Router Native](https://reacttraining.com/react-router/native/guides/quick-start)
     - [Native Base](https://nativebase.io/)
-    - Redux (w/Thunk)
+    - Redux with Thunk
 
 Back End:
 * Firebase
