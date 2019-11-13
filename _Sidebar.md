@@ -7,3 +7,5 @@
 * [NativeBase](https://github.com/LambdaCouncil/frontend/wiki/NativeBase)
   * [Why?](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#why)
   * [Example](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#example)
+* [Firebase](https://github.com/LambdaCouncil/frontend/wiki/Firebase)
+  * [Why?](https://github.com/LambdaCouncil/frontend/wiki/Firebase#why)
