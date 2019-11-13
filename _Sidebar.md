@@ -9,3 +9,4 @@
   * [Example](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#example)
 * [Firebase](https://github.com/LambdaCouncil/frontend/wiki/Firebase)
   * [Why?](https://github.com/LambdaCouncil/frontend/wiki/Firebase#why)
+  * [Cloud Firestore](https://github.com/LambdaCouncil/frontend/wiki/Firebase#cloud-firestore)
