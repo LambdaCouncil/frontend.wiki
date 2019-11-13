@@ -10,3 +10,7 @@
 * [Firebase](https://github.com/LambdaCouncil/frontend/wiki/Firebase)
   * [Why?](https://github.com/LambdaCouncil/frontend/wiki/Firebase#why)
   * [Cloud Firestore](https://github.com/LambdaCouncil/frontend/wiki/Firebase#cloud-firestore)
+    * [Users](https://github.com/LambdaCouncil/frontend/wiki/Firebase#users)
+    * [DirectMessages](https://github.com/LambdaCouncil/frontend/wiki/Firebase#directmessages)
+    * [Assignments](https://github.com/LambdaCouncil/frontend/wiki/Firebase#assignments)
+    * [Councils](https://github.com/LambdaCouncil/frontend/wiki/Firebase#councils)
