@@ -3,6 +3,7 @@
 * [Getting started](https://github.com/LambdaCouncil/frontend/wiki/Getting-started)
   * [Installation](https://github.com/LambdaCouncil/frontend/wiki/Getting-started#installation)
   * [Deployment](https://github.com/LambdaCouncil/frontend/wiki/Getting-started#deployment)
+  * [IMPORTANT](https://github.com/LambdaCouncil/frontend/wiki/Getting-started#important)
 * [NativeBase](https://github.com/LambdaCouncil/frontend/wiki/NativeBase)
   * [Why?](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#why)
   * [Example](https://github.com/LambdaCouncil/frontend/wiki/NativeBase#example)
