@@ -1,5 +1,7 @@
 # NativeBase
 
+NativeBase is an npm module for React Native that allows for streamlined styling. All styles are centralized in a single folder. In order to use the components you need to import them and then give it the class name that you want the component to use
+
 ## Why?
 
 We chose to go with NativeBase for styling our application because it centralizes all styles for a component and minimizes JSX bloat for specifying a style
