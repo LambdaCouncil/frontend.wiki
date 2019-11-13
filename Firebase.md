@@ -24,7 +24,15 @@ Cloud Firestore is the built in database for Firebase, it allows for real time e
 
 ### Users
 
-After a user registers using the normal Firebase procedures, we prompt for additional info from the user such as their avatar_url (profile pic), calling (role in the church), first and last name, and phone number. This additional info is inserted into the "users" collection with an "id" pointing to the normal Firebase user database.
+After a user registers using the normal Firebase procedures, we prompt for additional info:
+
+* avatar_url (profile pic URL)
+* calling (Role in the church)
+* firstName
+* lastName
+* phoneNumber
+
+This additional info is inserted into the "users" collection with an "id" pointing to the normal Firebase user database.
 
 This way we are linking a user's additional info we want in a separate location from the default Firebase user database
 
